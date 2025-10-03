@@ -2,4 +2,5 @@
     <string name="app_name">tp1</string>
     <string name="textview">Hello World!</string>
     <string name="button1">Button</string>
+    <string name="enter_how_much_cookies_you_want">Enter How Much Cookies You Want</string>
 </resources>

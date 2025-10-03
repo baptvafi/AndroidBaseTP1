@@ -1,13 +1,22 @@
+package com.example.tp1;
+
+import static android.graphics.Bitmap.*;
+import static android.graphics.BitmapFactory.*;
+
 import android.content.Context;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
 import android.graphics.Canvas;
 import android.util.AttributeSet;
 import android.view.View;
 import android.graphics.Paint;
 import android.graphics.Color;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 
 public class ToGraphic extends View {
+
     public ToGraphic(Context context, AttributeSet attrs) {
         super(context, attrs);
     }
@@ -32,6 +41,13 @@ public class ToGraphic extends View {
         View */
         String texte = "Bonjour MONDE";
         canvas.drawText(texte, (float) getWidth() /2, (float) getHeight() /2, p);
+
+        Bitmap b = decodeResource(getResources(), R.drawable.star_2b50);
+        //b = createBitmap(b,0,0,50,65);
+        canvas.drawBitmap(b, 10,10, p);
+
+        Toast.makeText(getContext(), "Il faut saisir une heure", Toast.LENGTH_SHORT).show();
         //super.onDraw(canvas);
     }
+
 }

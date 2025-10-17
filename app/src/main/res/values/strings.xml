@@ -1,6 +1,9 @@
 <resources>
     <string name="app_name">tp1</string>
     <string name="textview">Hello World!</string>
-    <string name="button1">Button</string>
+    <string name="button1">Lancer activité 2</string>
     <string name="enter_how_much_cookies_you_want">Enter How Much Cookies You Want</string>
+    <string name="title_activity_main">MonApp</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
 </resources>
